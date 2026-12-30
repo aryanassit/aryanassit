@@ -1,50 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-labelledby="title desc">
-<title id="title">Aryan Sharma | Build intelligent software</title>
-<desc id="desc">A custom engineering-inspired cover showing the path from interface through API and AI to a deployed product.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168" role="img" aria-labelledby="title desc">
+<title id="title">Aryan Sharma | developer dashboard</title>
+<desc id="desc">Full-stack engineering, applied AI and Java problem-solving. Available for software engineering internships.</desc>
 <defs>
-  <linearGradient id="background" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101925"/><stop offset="1" stop-color="#0b111a"/></linearGradient>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#223446" stroke-opacity=".45"/></pattern>
-  <linearGradient id="accent"><stop stop-color="#69e5d0"/><stop offset="1" stop-color="#64a8ff"/></linearGradient>
-  <clipPath id="cover"><rect width="960" height="236" rx="20"/></clipPath>
+ <linearGradient id="bg"><stop stop-color="#122334"/><stop offset="1" stop-color="#0d1420"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#65e4cb"/><stop offset=".65" stop-color="#64a8ff"/><stop offset="1" stop-color="#2d4055"/></linearGradient>
+ <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#263e51" stroke-opacity=".4"/></pattern>
+ <clipPath id="clip"><rect width="960" height="168" rx="17"/></clipPath>
 </defs>
 <style>
-  .mono {font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;}
-  .sans {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;}
-  .signal {animation: pulse 2.8s ease-in-out 3;}
-  @keyframes pulse {0%,100% {opacity: 1;} 50% {opacity: .4;}}
-  @media (prefers-reduced-motion: reduce) {.signal {animation: none;}}
+.sans{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.mono{font-family:ui-monospace,Consolas,"Liberation Mono",monospace}
+.cursor{animation:blink 1.3s steps(1,end) 7}
+.signal{animation:travel 4.8s ease-in-out 2}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.16}}
+@keyframes travel{0%{stroke-dashoffset:220}100%{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.cursor,.signal{animation:none}}
 </style>
-<g clip-path="url(#cover)">
-  <rect width="960" height="236" fill="url(#background)"/>
-  <rect width="960" height="236" fill="url(#grid)"/>
-  <rect x="1" y="1" width="958" height="234" rx="19" fill="none" stroke="#263c4d" stroke-width="2"/>
-  <path d="M0 0H960" stroke="url(#accent)" stroke-width="5"/>
-  <g class="mono" font-size="13" fill="#9fb4c9">
-    <circle cx="34" cy="31" r="4" fill="#69e5d0"/><text x="47" y="35">ARYANASSIT / ENGINEERING PROFILE</text>
-    <text x="926" y="35" text-anchor="end">GURUGRAM · IN</text>
-  </g>
-  <path d="M32 51H928" stroke="#2b3c4c"/>
-  <text x="32" y="106" font-size="43" font-weight="700" fill="#f2f7fa" class="sans">Build intelligent software.</text>
-  <text x="34" y="137" font-size="17" fill="#b5c9da" class="sans">Full-stack applications · Applied AI · Java &amp; DSA</text>
-  <g class="mono" font-size="13" font-weight="600">
-    <rect x="33" y="163" width="185" height="43" rx="8" fill="#142739" stroke="#3f6076"/>
-    <text x="125" y="189" text-anchor="middle" fill="#cce4f8">UI / React</text>
-    <path d="M218 184H257" stroke="#69e5d0" stroke-width="2"/><path d="m251 180 6 4-6 4" fill="none" stroke="#69e5d0" stroke-width="2"/>
-    <rect x="259" y="163" width="185" height="43" rx="8" fill="#142739" stroke="#3f6076"/>
-    <text x="351" y="189" text-anchor="middle" fill="#cce4f8">API / Python</text>
-    <path d="M444 184H483" stroke="#69e5d0" stroke-width="2"/><path d="m477 180 6 4-6 4" fill="none" stroke="#69e5d0" stroke-width="2"/>
-    <rect x="485" y="163" width="185" height="43" rx="8" fill="#142739" stroke="#3f6076"/>
-    <text x="577" y="189" text-anchor="middle" fill="#cce4f8">AI / Data</text>
-    <path d="M670 184H709" stroke="#69e5d0" stroke-width="2"/><path d="m703 180 6 4-6 4" fill="none" stroke="#69e5d0" stroke-width="2"/>
-    <rect x="711" y="163" width="216" height="43" rx="8" fill="#10322f" stroke="#388376"/>
-    <circle class="signal" cx="742" cy="184" r="4" fill="#69e5d0"/><text x="822" y="189" text-anchor="middle" fill="#a5f2df">SHIP / Cloud</text>
-  </g>
-  <g transform="translate(767 72)">
-    <rect width="159" height="75" rx="10" fill="#111f2b" stroke="#38556a"/>
-    <circle class="signal" cx="18" cy="19" r="4" fill="#69e5d0"/>
-    <text x="30" y="23" class="mono" font-size="11" fill="#a8efdd">OPEN TO</text>
-    <text x="16" y="45" class="sans" font-size="16" font-weight="600" fill="#f2f7fa">Software</text>
-    <text x="16" y="62" class="sans" font-size="13" fill="#b5c9da">internships</text>
-  </g>
+<g clip-path="url(#clip)">
+<rect width="960" height="168" fill="url(#bg)"/><rect width="960" height="168" fill="url(#grid)"/>
+<rect x="1" y="1" width="958" height="166" rx="17" fill="none" stroke="#385367" stroke-width="2"/>
+<path d="M0 1H960" stroke="url(#edge)" stroke-width="5"/>
+<circle cx="28" cy="26" r="4" fill="#65e4cb" class="cursor"/>
+<text x="42" y="31" class="mono" font-size="12" fill="#a8d6e7">aryanassit / developer profile</text>
+<text x="932" y="31" class="mono" font-size="12" text-anchor="end" fill="#a4e7cf">OPEN TO SWE INTERNSHIPS</text>
+<text x="27" y="79" class="sans" font-size="39" font-weight="700" fill="#f3f7fc">Build. Learn. Contribute.</text>
+<text x="28" y="108" class="sans" font-size="16" fill="#bdd2e4">Full-stack development · Applied AI · Java &amp; DSA</text>
+<rect x="28" y="125" width="470" height="25" rx="5" fill="#0f1a26" stroke="#30485e"/>
+<text x="41" y="142" class="mono" font-size="12" fill="#73ecd1">$</text><text x="56" y="142" class="mono" font-size="12" fill="#d5e8f6">code → test → iterate → ship</text>
+<rect x="272" y="132" width="7" height="12" rx="1" fill="#6ce6cf" class="cursor"/>
+<g transform="translate(629 51)">
+<path d="M3 69H42V35H83V67H124V13H165V45H208V3H253" stroke="#34566b" stroke-width="2.2" fill="none"/>
+<path d="M3 69H42V35H83V67H124V13H165V45H208V3H253" stroke="url(#edge)" stroke-width="2.5" stroke-dasharray="220 440" class="signal" fill="none"/>
+<circle cx="3" cy="69" r="4" fill="#6ce6cf"/><circle cx="83" cy="67" r="4" fill="#62a6f1"/><circle cx="124" cy="13" r="4" fill="#6ce6cf"/><circle cx="253" cy="3" r="4" fill="#a5f1de"/>
+<text x="0" y="96" class="mono" font-size="11" fill="#b3cee0">commit</text><text x="255" y="96" class="mono" font-size="11" text-anchor="end" fill="#b3cee0">ship</text>
+</g>
 </g>
 </svg>
