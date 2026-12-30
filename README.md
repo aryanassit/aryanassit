@@ -1,78 +1,107 @@
-<p align="center">
-  <img src="YOOOO.png" width="700" />
-</p>
-
-# Hi 👋, I'm ARYAN
-
-### A passionate developer from gurugram
-
-
-
-</div>
-
-## 🚀 About Me
-
-I'm a student with a keen interest in frontend web development. I love creating intuitive and responsive digital experiences. Currently exploring new technologies while working on projects like Campus to Corporate and Librohub. Always open to collaborations and learning opportunities!
-
-
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=aryanassit&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=aryanassit&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aryanassit&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=aryanassit&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-## 📚 Learning & Knowledge
-
-<div align="left">
-
-- 🌱 I'm currently learning more about project structures to have knowledge in building projects and also working on dsa.
-
-</div>
-
-
-
-
-
-
-
-
-## 📞 Contact & Links
-
-<div align="left">
-
-<h3><i>How to reach me🤝 : aryanassit@gmail.com </i></h3>
-
-</div>
-
-## ⚡ Fun Fact
-
 <div align="center">
-
-*I CAN MAKE U LAUGH*
-
+  <img src="assets/profile-banner.svg" width="100%" alt="Aryan Sharma — Full-stack development and applied AI. Building the interface, connecting the API, integrating the model, and shipping the product.">
+  <h1>Aryan Sharma</h1>
+  <p><strong>Full-stack developer · Applied AI · B.Tech CSE</strong></p>
+  <p>Gurugram, India · K.R. Mangalam University · Open to software engineering internships</p>
+  <p>
+    <a href="https://github.com/aryanassit/Portfolio"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+    <a href="https://github.com/aryanassit/Portfolio/blob/main/assets/Aryan-Sharma-Resume.pdf"><strong>Résumé</strong></a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/aryan-sharma-584a16378/">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://leetcode.com/u/aryannsharma01/">LeetCode</a> &nbsp;·&nbsp;
+    <a href="mailto:aryanassit@gmail.com">Email</a>
+  </p>
 </div>
 
-## 🌐 Connect with Me
+I build web applications that turn complex backend and AI workflows into usable interfaces. My project experience spans React and Next.js applications, Python REST APIs, browser media capture, and ML-powered dashboards. I'm currently strengthening algorithmic problem-solving in Java and studying system design.
 
-<div align="center">
+## Selected engineering work
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/https://github.com/aryanassit)&nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/https://www.linkedin.com/in/aryan-sharma-584a16378/)&nbsp;&nbsp;&nbsp;[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/https://leetcode.com/u/aryannsharma01/)
+| Project | What it does and what I contributed |
+| :--- | :--- |
+| **[MockStar](https://github.com/aryanassit/MOCKSTAR)** · AI interview practice<br>Next.js · TypeScript · FastAPI · Supabase · Gemini | Résumé-grounded questions, recorded answers and a retrieval-based feedback coach. **My focus:** authentication, frontend UI, MediaRecorder and Web Audio voice-activity detection. I also contributed API and dashboard changes. [Live demo](https://mockstar-7414.vercel.app/) · [Interview implementation](https://github.com/aryanassit/MOCKSTAR/blob/main/ai-mock-interview/app/interview/page.tsx) |
+| **[NeuroTrade AI](https://github.com/aryanassit/NeuroTrade_AI)** · Team ML research<br>React · FastAPI · LSTM · FinBERT · MongoDB | Combines historical price-trend estimation and headline sentiment in an interactive educational dashboard. **My focus:** React charting, tokenization and LSTM-related work. [Live demo](https://www.neurotradeai.tech/) · [API code](https://github.com/aryanassit/NeuroTrade_AI/blob/main/NueroTrade-AI-main/backend/main.py) · [Team source](https://github.com/LUcky220529/AI-Driven-Stock-Market-Sentiment-Prediction-System) |
+| **[FinTrack](https://github.com/aryanassit/FINTRACK_PROJECT)** · Full-stack finance tracker<br>Flask · SQLAlchemy · SQLite · Chart.js | Transaction CRUD, category and monthly analytics, CSV/PDF exports. Modular routing and service-layer separation. [Transaction API](https://github.com/aryanassit/FINTRACK_PROJECT/blob/main/backend/routes/transactions.py) · [Export service](https://github.com/aryanassit/FINTRACK_PROJECT/blob/main/backend/services/export_service.py) |
+| **[Developer Portfolio](https://github.com/aryanassit/Portfolio)** · Technical case studies<br>HTML · CSS · JavaScript · GitHub Actions | Documents architecture, individual vs. team contributions, trade-offs and project source links. Includes responsive design, accessibility features and automated static checks. [Project case studies](https://github.com/aryanassit/Portfolio/tree/main/projects) · [Quality checks](https://github.com/aryanassit/Portfolio/tree/main/scripts) |
 
-</div>
+<details>
+<summary><strong>Deep dive: MockStar system design and engineering decisions</strong></summary>
 
-<div align="center">
+The team separated the frontend interaction layer from FastAPI's post-recording processing pipeline. The browser records answers; the backend coordinates language-model analysis and video processing, and stored feedback is available to the retrieval-based coach.
 
-### 🎯 "Code is like humor. When you have to explain it, it's bad." – Cory House
+```mermaid
+flowchart LR
+    A["Next.js / browser"] -->|"Auth & media"| S["Supabase"]
+    A -->|"Request analysis"| B["FastAPI"]
+    B -->|"Content feedback"| G["Gemini"]
+    B -->|"Delivery estimates"| V["MediaPipe / OpenCV"]
+    B -->|"Session context"| R["RAG coach"]
+    R --> S
+    B -->|"Results"| A
+```
 
-**Thank you for visiting my profile! 😊**
+- **Concurrency:** independent language and vision analysis run together, rather than serially.
+- **Resource constraints:** sampled frames and deferred analysis limit client and backend workload.
+- **Resilience:** alternative model and vision-engine paths provide fallbacks.
+- **Responsible use:** feedback is for practice; camera-derived signals are estimates, not hiring assessments.
 
-![Profile Views](https://komarev.com/ghpvc/?username=yourusername&color=brightgreen&style=flat-square&label=Profile+Views)
+[Vision service](https://github.com/aryanassit/MOCKSTAR/blob/main/ai-backend/services/vision_service.py) · [Retrieval service](https://github.com/aryanassit/MOCKSTAR/blob/main/ai-backend/services/rag_service.py) · [Full architecture](https://github.com/aryanassit/MOCKSTAR#-system-architecture)
 
-</div>
+</details>
+
+<details>
+<summary><strong>Deep dive: NeuroTrade AI data flow and limitations</strong></summary>
+
+```mermaid
+flowchart LR
+    U["React dashboard"] --> F["FastAPI"]
+    F --> P["Price history / LSTM"]
+    F --> N["News / FinBERT"]
+    P --> F
+    N --> F
+    F --> M["MongoDB cache"]
+    F --> G["Gemini summary"]
+    F --> U
+```
+
+The team used separate price and text pipelines, then combined results for frontend visualization. My work centered on the dashboard and model-related tasks. The output is an experimental research signal, not a validated trading strategy or financial advice.
+
+[Training code](https://github.com/aryanassit/NeuroTrade_AI/blob/main/NueroTrade-AI-main/backend/train_lstm.py) · [Team documentation](https://github.com/LUcky220529/AI-Driven-Stock-Market-Sentiment-Prediction-System)
+
+</details>
+
+*MockStar and NeuroTrade are team projects. Live demos may require sign-in or depend on a running backend.*
+
+## Technical toolkit
+
+| Area | Technologies and demonstrated application |
+| :--- | :--- |
+| **Languages** | Java (DSA & OOP), Python (APIs & ML), JavaScript, TypeScript, SQL, C++ |
+| **Frontend** | React, Next.js, HTML/CSS, Tailwind CSS, Recharts, Chart.js |
+| **Backend** | FastAPI, Flask, REST APIs, authentication, async processing |
+| **Applied AI** | Gemini API, RAG, TensorFlow/Keras, LSTM, FinBERT, OpenCV, MediaPipe |
+| **Data** | Supabase/PostgreSQL, MongoDB, SQLite, SQLAlchemy |
+| **Developer workflow** | Git/GitHub, GitHub Actions, Postman, Linux/WSL, Vercel, Render |
+| **Computer science** | Data structures & algorithms, object-oriented programming, DBMS, operating systems; studying system design |
+
+## Education & credentials
+
+**B.Tech in Computer Science and Engineering** · K.R. Mangalam University · 2024–present  
+CGPA: **8.76** (as listed in my portfolio)
+
+- **Microsoft Certified: Azure Fundamentals (AZ-900)** · 2025
+- **AWS Cloud Computing Fundamentals** · 2026
+- **Goldman Sachs Controllers Job Simulation** · Forage, 2026 (virtual learning simulation)
+
+## Engineering activity
+
+<img src="assets/project-activity.svg" width="100%" alt="GitHub project activity snapshot showing the primary repository languages and latest repository push dates for four selected projects.">
+
+The card uses public GitHub repository metadata, not estimated proficiency or personal commit counts. Repository pushes can include teammates and automation. [See my GitHub contribution history](https://github.com/aryanassit?tab=overview) · [How the card is generated](scripts/README.md).
+
+## What I'm working toward
+
+- Developing stronger Java DSA foundations through [LeetCode](https://leetcode.com/u/aryannsharma01/).
+- Practising backend architecture, API design, testing, and secure deployment.
+- Exploring AI-assisted applications that have clear data flows and measurable limitations.
+
+**Let's connect.** I'm interested in software engineering internships, full-stack development and applied-AI opportunities. [LinkedIn](https://www.linkedin.com/in/aryan-sharma-584a16378/) · [Email](mailto:aryanassit@gmail.com)
