@@ -1,8 +1,8 @@
 <div align="center">
   <img src="assets/profile-banner.svg" width="100%" alt="Build. Learn. Contribute. — Full-stack development, applied AI and Java DSA.">
   <h1>Aryan Sharma</h1>
-  <p><strong>Full-stack developer · Applied AI · B.Tech CSE</strong></p>
-  <p>Gurugram, India · K.R. Mangalam University · Open to software engineering internships</p>
+  <p><strong>Full-stack developer · Applied AI </strong></p>
+  
   <p>
     <a href="https://github.com/aryanassit/Portfolio"><strong>Portfolio</strong></a> ·
     <a href="https://github.com/aryanassit/Portfolio/blob/main/assets/Aryan-Sharma-Resume.pdf"><strong>Résumé</strong></a> ·
