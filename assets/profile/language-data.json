@@ -1,8 +1,11 @@
 {
-  "basis": "repos",
+  "basis": "bytes",
   "values": {
-    "HTML": 1,
-    "JavaScript": 2,
-    "TypeScript": 1
+    "CSS": 89781,
+    "HTML": 59306,
+    "JavaScript": 63058,
+    "Procfile": 23,
+    "Python": 72884,
+    "TypeScript": 157554
   }
 }
