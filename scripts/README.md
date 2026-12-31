@@ -23,3 +23,19 @@ python3 scripts/update_contributions.py
 ```
 
 `FORCE_RENDER=1` regenerates a snapshot after styling changes. The initial card was seeded from the signed-out public contribution calendar on 2026-12-30; its daily counts matched the public total (314). Subsequent snapshots follow GitHub's public-visible contribution rules.
+
+## Theme-aware visual profile
+
+`render_profile.py` creates original paired dark/light SVGs in `assets/profile/`.
+The identity header and technology atlas are self-contained. The contribution cards
+derive statistics from the 365 day-level counts already rendered by
+`update_contributions.py`; the calendar and summary share the same source.
+The current streak permits today's incomplete day, but not gaps before today.
+The language card aggregates GitHub-classified bytes from the four selected public
+repositories (including team code). When byte counts are unavailable, it preserves
+the last valid byte snapshot, or uses a clearly labeled primary-language distribution
+from the public repository activity snapshot. It is not a proficiency score.
+The workflow enables language API refresh through `PROFILE_FETCH_LANGUAGES=1`;
+local rendering without that variable does not require network access.
+Run `python3 scripts/render_profile.py` to regenerate the cards, and
+`python3 -m unittest discover -s scripts -p 'test_*.py'` to test generators.

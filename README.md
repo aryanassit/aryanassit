@@ -1,8 +1,11 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Build. Learn. Contribute. — Full-stack development, applied AI and Java DSA.">
-  <h1>Aryan Sharma</h1>
-  <p><strong>Full-stack developer · Applied AI </strong></p>
-  
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/header-light.svg">
+  <img src="assets/profile/header-dark.svg" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA" width="100%">
+</picture>
+
   <p>
     <a href="https://github.com/aryanassit/Portfolio"><strong>Portfolio</strong></a> ·
     <a href="https://github.com/aryanassit/Portfolio/blob/main/assets/Aryan-Sharma-Resume.pdf"><strong>Résumé</strong></a> ·
@@ -10,25 +13,47 @@
     <a href="https://leetcode.com/u/aryannsharma01/">LeetCode</a> ·
     <a href="mailto:aryanassit@gmail.com">Email</a>
   </p>
-  <p><a href="#contribution-dashboard">Activity</a> · <a href="#technology-stack">Stack</a> · <a href="#selected-builds">Projects</a> · <a href="#credentials">Credentials</a></p>
+
+<p><a href="#contributions">Contributions</a> · <a href="#technology-stack">Tech stack</a> · <a href="#selected-builds">Selected work</a> · <a href="#credentials">Credentials</a></p>
 </div>
 
-## Contribution dashboard
+## Contributions
 
-<a href="https://github.com/aryanassit#js-contribution-activity-description"><img src="assets/contributions.svg" width="100%" alt="Actual GitHub contribution calendar showing yearly contributions, active days, 30-day contributions, longest streak, and monthly totals. Click to open the native contribution calendar."></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/stats-light.svg">
+  <img src="assets/profile/stats-dark.svg" alt="Public GitHub contribution metrics and language composition across four featured public repositories" width="100%">
+</picture>
 
-**[Explore individual contribution days ↗](https://github.com/aryanassit#js-contribution-activity-description)** · [Browse repositories](https://github.com/aryanassit?tab=repositories) · [Refresh workflow](https://github.com/aryanassit/aryanassit/actions/workflows/refresh-profile.yml)
+<a href="https://github.com/aryanassit#js-contribution-activity-description">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/calendar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/calendar-light.svg">
+  <img src="assets/profile/calendar-dark.svg" alt="Past 365 days of GitHub-visible contributions and monthly totals. Open the native GitHub contribution calendar for individual days." width="100%">
+</picture>
+</a>
+
+[Explore contribution history ↗](https://github.com/aryanassit#js-contribution-activity-description) · [All repositories](https://github.com/aryanassit?tab=repositories) · [Refresh status](https://github.com/aryanassit/aryanassit/actions/workflows/refresh-profile.yml)
 
 <details>
-<summary><strong>More activity details and data sources</strong></summary>
+<summary>Data sources &amp; recent repository activity</summary>
 
-<img src="assets/project-activity.svg" width="100%" alt="Selected repository push dates and primary languages.">
+<img src="assets/project-activity.svg" width="100%" alt="Public project metadata, primary languages, and recent repository push dates.">
 
-The dashboard uses GitHub-visible contributions — not estimated coding time, proficiency scores or fabricated commits. GitHub Actions refreshes it daily and updates the files only when meaningful data changes. Repository push dates can include collaborators and automation. [Generator documentation](scripts/README.md).
+Contribution figures are based on GitHub-visible activity, and the current streak allows for today's unfinished day. The language panel uses public GitHub language-byte counts when available and otherwise clearly displays the primary-language mix of the four featured repositories. These are repository statistics, not skill rankings or personal lines of code. The workflow refreshes the data daily and publishes only material changes. [Generator documentation](scripts/README.md).
 
 </details>
 
 ## Technology stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/stack-light.svg">
+  <img src="assets/profile/stack-dark.svg" alt="Technology atlas: languages; frontend; backend and APIs; data and storage; applied AI and ML; developer tooling and cloud. Expand the next section for text and clickable skill badges." width="100%">
+</picture>
+
+<details>
+<summary>Explore individual technologies and related code</summary>
 
 **Languages**
 
@@ -105,14 +130,9 @@ The dashboard uses GitHub-visible contributions — not estimated coding time, p
 
 *Click a linked skill badge to explore relevant project code or coding activity. These are technologies I've used or studied.*
 
-<details>
-<summary><strong>Computer science & currently learning</strong></summary>
-
-- Java DSA, algorithms, OOP, DBMS and operating systems.
-- Strengthening backend architecture, testing, secure deployment and system design.
-- Practising placement coding patterns on [LeetCode](https://leetcode.com/u/aryannsharma01/).
-
 </details>
+
+**Core CS:** Java DSA · OOP · DBMS · Operating systems. Currently strengthening system design, backend architecture and testing through projects and [coding practice](https://leetcode.com/u/aryannsharma01/).
 
 ## Selected builds
 

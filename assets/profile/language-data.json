@@ -1,0 +1,8 @@
+{
+  "basis": "repos",
+  "values": {
+    "HTML": 1,
+    "JavaScript": 2,
+    "TypeScript": 1
+  }
+}

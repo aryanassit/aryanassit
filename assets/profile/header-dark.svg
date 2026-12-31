@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="238" viewBox="0 0 960 238" role="img" aria-labelledby="title desc">
+<title id="title">Aryan Sharma — full-stack developer and applied AI</title><desc id="desc">Web systems, intelligent interfaces and Java data structures and algorithms.</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;fill:#f3f3fb;}
+.muted{fill:#aeb8cf;}
+.mono{font-family:ui-monospace,'Cascadia Code',Consolas,monospace;}
+.eyebrow{font-size:13px;font-weight:650;letter-spacing:2px;}
+.drift{animation:breathe 5s ease-in-out 2;}
+@keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.drift{animation:none}}
+</style>
+<rect x="1" y="1" width="958" height="236" rx="18" fill="#101421" stroke="#30394f" stroke-width="1.5"/>
+<defs>
+      <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252445"/><stop offset="1" stop-color="#153a39"/></linearGradient>
+      <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6a8ff"/><stop offset=".55" stop-color="#77e4cb"/><stop offset="1" stop-color="#f8a295"/></linearGradient>
+      <clipPath id="bounds"><rect x="2" y="2" width="956" height="234" rx="17"/></clipPath>
+      <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#aeb8cf" opacity=".14"/></pattern>
+    </defs>
+    <g clip-path="url(#bounds)">
+      <path d="M515 0H960V238H490C590 179 546 77 515 0Z" fill="url(#wash)"/>
+      <rect x="578" y="0" width="382" height="238" fill="url(#dotgrid)"/>
+      <g fill="none" stroke="url(#ribbon)" stroke-linecap="round">
+        <path d="M563 259C515 146 717 201 665 101S737 -26 884 24 987 168 925 244" stroke-width="1.4" opacity=".42"/>
+        <path d="M595 251C548 145 747 209 701 103S763 -2 861 33 966 160 899 240" stroke-width="2.4" opacity=".68"/>
+        <path d="M625 248C605 162 767 202 737 111S776 28 856 49 926 157 872 231" stroke-width="6" opacity=".82" class="drift"/>
+        <path d="M654 249C630 184 790 211 772 124S796 66 842 77 889 159 847 221" stroke-width="1.5" opacity=".55"/>
+      </g>
+      <circle cx="701" cy="103" r="5" fill="#77e4cb"/>
+      <circle cx="884" cy="24" r="4" fill="#f8a295"/>
+      <circle cx="872" cy="231" r="4" fill="#b6a8ff"/>
+      <g transform="translate(745 86)">
+       <circle cx="60" cy="39" r="57" fill="#101421" opacity=".94" stroke="#30394f"/>
+       <path d="M27 62L50 13L73 62M36 43H64M81 25Q68 17 68 34Q68 45 83 45Q99 46 91 58Q85 65 75 61" fill="none" stroke="url(#ribbon)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <text x="36" y="37" font-size="14" font-weight="600" class="mono" style="fill:#77e4cb">@aryanassit</text>
+    <text x="34" y="101" font-size="54" font-weight="750">Aryan Sharma</text>
+    <text x="36" y="137" font-size="25" font-weight="550">Full-stack developer · Applied AI</text>
+    <text x="36" y="173" font-size="18" font-weight="450" class="muted">Web systems, intelligent interfaces, and Java DSA.</text>
+    <path d="M37 193H496" stroke="#30394f"/>
+    <text x="36" y="218" font-size="12" font-weight="650" class="eyebrow" style="fill:#b6a8ff">ENGINEERING  /  LEARNING  /  CONTRIBUTING</text>
+    
+</svg>

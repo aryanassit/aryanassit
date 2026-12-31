@@ -7,6 +7,8 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/render_profile.py'
+      - 'scripts/test_profile.py'
       - 'scripts/update_activity.py'
       - 'scripts/test_activity.py'
       - 'scripts/update_contributions.py'
@@ -37,11 +39,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/update_activity.py
+      - name: Render theme-aware profile cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_FETCH_LANGUAGES: '1'
+        run: python3 scripts/render_profile.py
       - name: Publish only meaningful changes
         run: |
-          git add assets/project-activity.svg assets/contributions.svg
+          git add assets/project-activity.svg assets/contributions.svg assets/profile
           if git diff --cached --quiet; then
-            echo "Contribution and project data unchanged."
+            echo "Contribution, language and project data unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
