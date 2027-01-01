@@ -14,6 +14,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 from update_activity import PROJECTS, fetch, write_if_changed
+from render_dimension import dimension_header, landscape, shade
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets" / "profile"
@@ -109,7 +110,11 @@ def stack(t):
         col=i%2; row=i//2
         x=30+col*465; y=104+row*115
         inner+=f'<path d="M{x} {y-11}V{y+(77 if row<2 else 99)}" stroke="{t[color]}" stroke-width="3" stroke-linecap="round"/>'
-        inner+=txt(x+13,y+4,label,20,"",700,t[color])
+        # Small dimensional module markers; category, not a fake proficiency score.
+        icon=x+19
+        c=t[color]
+        inner+=f'<path d="M{icon} {y-9}l10 -5 10 5 -10 5Z" fill="{c}"/><path d="M{icon} {y-9}v11l10 5v-11Z" fill="{shade(c,.72)}"/><path d="M{icon+10} {y-4}l10 -5v11l-10 5Z" fill="{shade(c,.50)}"/>'
+        inner+=txt(x+47,y+4,label,20,"",700,t[color])
         for j,entry in enumerate(rows):
             labels=entry.split(" · ")
             # Fit the row within its column, including the color marker.
@@ -119,7 +124,8 @@ def stack(t):
             for word,width in zip(labels,widths):
                 width*=scale
                 cy=y+17+j*28
-                inner+=f'<rect x="{offset:.1f}" y="{cy}" width="{width:.1f}" height="23" rx="5" fill="{t['surface']}" stroke="{t['border']}" stroke-width=".7"/>'
+                inner+=f'<rect x="{offset:.1f}" y="{cy+2}" width="{width:.1f}" height="23" rx="5" fill="{t["border"]}"/>'
+                inner+=f'<rect x="{offset:.1f}" y="{cy}" width="{width:.1f}" height="23" rx="5" fill="{t['surface']}" stroke="{t['border']}" stroke-width=".7"/>' 
                 inner+=f'<circle cx="{offset+9:.1f}" cy="{cy+11.5}" r="2.8" fill="{t[color]}"/>'
                 inner+=txt(round(offset+16,1),cy+16,word,14,"",550)
                 offset+=width+6
@@ -211,7 +217,7 @@ def stats(days,mix,t):
     caption="GitHub language bytes · 4 featured public repos" if basis=="bytes" else "Primary languages · 4 featured public repos"
     inner+=txt(504,60,caption,14,"muted",450)
     ordered=sorted(vals.items(),key=lambda item:(-item[1],item[0]))
-    if len(ordered)>5: ordered=ordered[:4]+[("Other",sum(v for _,v in ordered[4:]))]
+    if len(ordered)>6: ordered=ordered[:5]+[("Other",sum(v for _,v in ordered[5:]))]
     pos=504
     for name,n in ordered:
         width=n/total_bytes*426
@@ -219,9 +225,9 @@ def stats(days,mix,t):
         inner+=f'<rect x="{pos:.2f}" y="82" width="{width:.2f}" height="16" rx="2" fill="{color}"/>'
         pos+=width
     for i,(name,n) in enumerate(ordered):
-        y=124+i*25; color=LANG_COLORS.get(name,t["violet"])
+        y=120+i*22; color=LANG_COLORS.get(name,t["violet"])
         inner+=f'<circle cx="510" cy="{y-5}" r="5" fill="{color}"/>'
-        inner+=txt(524,y,name,16,"",550)+txt(929,y,f"{n/total_bytes:.1%}",15,"mono",650,anchor="end")
+        inner+=txt(524,y,name,16,"",550)+txt(929,y,("<0.1%" if 0<n/total_bytes<.001 else f"{n/total_bytes:.1%}"),15,"mono",650,anchor="end")
     inner+=txt(504,249,"Repository composition, not skill proficiency.",13,"muted",450)
     desc=f"{total} contributions; {active} active days; {recent} contributions in last 30 days; {current} day current streak; {longest} day longest streak. {caption}: "+", ".join(f"{n}: {v/total_bytes:.1%}" for n,v in ordered)
     return svg(960,272,"Public activity and codebase language mix",desc,inner,t)
@@ -260,7 +266,7 @@ def main():
     days=read_days(ROOT/"assets"/"contributions.svg")
     mix=mix_data()
     for mode,t in THEMES.items():
-        for name,content in (("header",header(t)),("stack",stack(t)),("stats",stats(days,mix,t)),("calendar",calendar(days,t))):
+        for name,content in (("header",dimension_header(t,svg,txt)),("stack",stack(t)),("stats",stats(days,mix,t)),("calendar",calendar(days,t)),("city",landscape(days,t,svg,txt))):
             ET.fromstring(content)
             write_if_changed(OUT/f"{name}-{mode}.svg",content)
 

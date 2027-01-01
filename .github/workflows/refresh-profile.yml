@@ -3,10 +3,12 @@ name: Refresh GitHub contribution dashboard
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 7 * * *'
+    - cron: '17 */6 * * *'
   push:
     branches: [main]
     paths:
+      - 'scripts/render_dimension.py'
+      - 'scripts/test_dimension.py'
       - 'scripts/render_profile.py'
       - 'scripts/test_profile.py'
       - 'scripts/update_activity.py'

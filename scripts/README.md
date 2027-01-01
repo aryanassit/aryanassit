@@ -39,3 +39,20 @@ The workflow enables language API refresh through `PROFILE_FETCH_LANGUAGES=1`;
 local rendering without that variable does not require network access.
 Run `python3 scripts/render_profile.py` to regenerate the cards, and
 `python3 -m unittest discover -s scripts -p 'test_*.py'` to test generators.
+
+
+## Dimensional profile visuals
+
+`render_dimension.py` draws the self-contained orbital identity and an isometric
+contribution city in paired dark/light SVGs. Each of 365 buildings represents a
+real dated count from the existing public contribution calendar. Empty days
+have a low platform; positive counts have heights on a logarithmic scale
+relative to the peak. Colors and heights never imply proficiency. A second
+chart plots the exact last 14 days. The legacy calendar and monthly totals
+remain available in the profile's expandable classic-calendar section.
+
+Animation is CSS-only, supports reduced motion, and does not require scripts,
+cookies, browsers or external image requests. The native GitHub contribution
+calendar provides individual-day drill-down. The scheduled workflow now runs
+every six hours (subject to GitHub scheduling) and still publishes only
+changed data. All generated views share the existing public snapshot.

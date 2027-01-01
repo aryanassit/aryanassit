@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="238" viewBox="0 0 960 238" role="img" aria-labelledby="title desc">
-<title id="title">Aryan Sharma — full-stack developer and applied AI</title><desc id="desc">Web systems, intelligent interfaces and Java data structures and algorithms.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" aria-labelledby="title desc">
+<title id="title">Aryan Sharma — full-stack developer and applied AI</title><desc id="desc">Original dimensional orbital AS identity. Web systems, intelligent interfaces, and Java data structures and algorithms.</desc>
 <style>
 text{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;fill:#20223a;}
 .muted{fill:#535d74;}
@@ -9,35 +9,55 @@ text{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;fill:#20223
 @keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.drift{animation:none}}
 </style>
-<rect x="1" y="1" width="958" height="236" rx="18" fill="#f8f8ff" stroke="#d1d5e7" stroke-width="1.5"/>
+<rect x="1" y="1" width="958" height="262" rx="18" fill="#f8f8ff" stroke="#d1d5e7" stroke-width="1.5"/>
 <defs>
-      <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6e0fc"/><stop offset="1" stop-color="#d4f3ea"/></linearGradient>
-      <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5c48b9"/><stop offset=".55" stop-color="#087d70"/><stop offset="1" stop-color="#a74c45"/></linearGradient>
-      <clipPath id="bounds"><rect x="2" y="2" width="956" height="234" rx="17"/></clipPath>
-      <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#535d74" opacity=".14"/></pattern>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6e0fc"/><stop offset=".55" stop-color="#f8f8ff"/><stop offset="1" stop-color="#d4f3ea"/></linearGradient>
+    <radialGradient id="planet" cx=".32" cy=".24" r=".78"><stop stop-color="#5c48b9" stop-opacity=".85"/><stop offset=".48" stop-color="#e6e0fc"/><stop offset="1" stop-color="#f8f8ff"/></radialGradient>
+    <radialGradient id="glow"><stop stop-color="#087d70" stop-opacity=".27"/><stop offset="1" stop-color="#087d70" stop-opacity="0"/></radialGradient>
+    <linearGradient id="orbit" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#5c48b9"/><stop offset=".55" stop-color="#087d70"/><stop offset="1" stop-color="#a74c45"/></linearGradient>
+    <clipPath id="bounds"><rect x="2" y="2" width="956" height="260" rx="17"/></clipPath>
+    <clipPath id="disc"><circle cx="765" cy="130" r="81"/></clipPath>
+    <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#535d74" opacity=".2"/></pattern>
     </defs>
+    <style>
+      .orbit-beacon{animation:orbit-spin 12s linear infinite;transform-box:view-box;transform-origin:765px 130px;}
+      .star{animation:starshine 3.8s ease-in-out infinite alternate;}
+      @keyframes orbit-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+      @keyframes starshine{0%{opacity:.24}100%{opacity:1}}
+      @media(prefers-reduced-motion:reduce){.orbit-beacon,.star{animation:none}}
+    </style>
     <g clip-path="url(#bounds)">
-      <path d="M515 0H960V238H490C590 179 546 77 515 0Z" fill="url(#wash)"/>
-      <rect x="578" y="0" width="382" height="238" fill="url(#dotgrid)"/>
-      <g fill="none" stroke="url(#ribbon)" stroke-linecap="round">
-        <path d="M563 259C515 146 717 201 665 101S737 -26 884 24 987 168 925 244" stroke-width="1.4" opacity=".42"/>
-        <path d="M595 251C548 145 747 209 701 103S763 -2 861 33 966 160 899 240" stroke-width="2.4" opacity=".68"/>
-        <path d="M625 248C605 162 767 202 737 111S776 28 856 49 926 157 872 231" stroke-width="6" opacity=".82" class="drift"/>
-        <path d="M654 249C630 184 790 211 772 124S796 66 842 77 889 159 847 221" stroke-width="1.5" opacity=".55"/>
+      <rect x="2" y="2" width="956" height="260" fill="url(#space)"/>
+      <path d="M555 2H958V262H480C548 210 615 85 555 2Z" fill="url(#dots)"/>
+      <circle cx="765" cy="130" r="145" fill="url(#glow)"/>
+      <ellipse cx="765" cy="130" rx="151" ry="53" transform="rotate(-24 765 130)" fill="none" stroke="url(#orbit)" stroke-width="1.4" opacity=".48"/>
+      <ellipse cx="765" cy="130" rx="126" ry="102" transform="rotate(35 765 130)" fill="none" stroke="#5c48b9" stroke-width="1" opacity=".25"/>
+      <circle cx="765" cy="130" r="84" fill="none" stroke="#087d70" stroke-width="1" opacity=".55"/>
+      <circle cx="765" cy="130" r="81" fill="url(#planet)" stroke="#d1d5e7"/>
+      <g clip-path="url(#disc)" fill="none" stroke="#5c48b9" stroke-width=".75" opacity=".26">
+        <ellipse cx="765" cy="130" rx="32" ry="81"/><ellipse cx="765" cy="130" rx="60" ry="81"/>
+        <ellipse cx="765" cy="130" rx="81" ry="26"/><ellipse cx="765" cy="130" rx="81" ry="51"/>
+        <path d="M684 130H846M765 49V211"/>
       </g>
-      <circle cx="701" cy="103" r="5" fill="#087d70"/>
-      <circle cx="884" cy="24" r="4" fill="#a74c45"/>
-      <circle cx="872" cy="231" r="4" fill="#5c48b9"/>
-      <g transform="translate(745 86)">
-       <circle cx="60" cy="39" r="57" fill="#f8f8ff" opacity=".94" stroke="#d1d5e7"/>
-       <path d="M27 62L50 13L73 62M36 43H64M81 25Q68 17 68 34Q68 45 83 45Q99 46 91 58Q85 65 75 61" fill="none" stroke="url(#ribbon)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="744" cy="92" rx="43" ry="20" transform="rotate(-35 744 92)" fill="#20223a" opacity=".065"/>
+      <path d="M721 161L746 103L771 161M731 141H761M798 114Q784 101 774 113Q765 130 790 134Q809 139 803 151Q796 165 778 156" fill="none" stroke="#f8f8ff" opacity=".65" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(2 3)"/>
+      <path d="M721 161L746 103L771 161M731 141H761M798 114Q784 101 774 113Q765 130 790 134Q809 139 803 151Q796 165 778 156" fill="none" stroke="url(#orbit)" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M627 191A151 53 -24 0 0 903 69" fill="none" stroke="url(#orbit)" stroke-width="2.8" opacity=".8"/>
+      <circle cx="765" cy="34" r="4.4" fill="#087d70" class="orbit-beacon"/>
+      <g stroke="#20223a" stroke-linecap="round">
+      <path d="M606 63v10m-5-5h10" class="star" style="animation-delay:-1.2s" opacity=".7"/>
+      <path d="M912 191v12m-6-6h12" class="star" style="animation-delay:-2.1s" opacity=".8"/>
+      <path d="M879 30v8m-4-4h8" class="star" opacity=".65"/>
       </g>
+      <circle cx="634" cy="214" r="2.6" fill="#a74c45" class="star"/>
+      <circle cx="916" cy="108" r="2.4" fill="#5c48b9" class="star" style="animation-delay:-.8s"/>
+      <circle cx="655" cy="37" r="1.8" fill="#087d70"/>
     </g>
-    <text x="36" y="37" font-size="14" font-weight="600" class="mono" style="fill:#087d70">@aryanassit</text>
-    <text x="34" y="101" font-size="54" font-weight="750">Aryan Sharma</text>
-    <text x="36" y="137" font-size="25" font-weight="550">Full-stack developer · Applied AI</text>
-    <text x="36" y="173" font-size="18" font-weight="450" class="muted">Web systems, intelligent interfaces, and Java DSA.</text>
-    <path d="M37 193H496" stroke="#d1d5e7"/>
-    <text x="36" y="218" font-size="12" font-weight="650" class="eyebrow" style="fill:#5c48b9">ENGINEERING  /  LEARNING  /  CONTRIBUTING</text>
+    <text x="36" y="43" font-size="14" font-weight="650" class="mono" style="fill:#087d70">@aryanassit</text>
+    <text x="34" y="112" font-size="54" font-weight="750">Aryan Sharma</text>
+    <text x="36" y="153" font-size="24" font-weight="550">Full-stack developer · Applied AI</text>
+    <text x="36" y="187" font-size="17.5" font-weight="450" class="muted">Web systems, intelligent interfaces, and Java DSA.</text>
+    <path d="M36 211H505" stroke="#d1d5e7"/>
+    <text x="36" y="237" font-size="12" font-weight="650" class="eyebrow" style="fill:#5c48b9">ENGINEERING  /  LEARNING  /  CONTRIBUTING</text>
     
 </svg>

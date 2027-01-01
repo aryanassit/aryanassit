@@ -27,20 +27,33 @@
 
 <a href="https://github.com/aryanassit#js-contribution-activity-description">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/calendar-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/calendar-light.svg">
-  <img src="assets/profile/calendar-dark.svg" alt="Past 365 days of GitHub-visible contributions and monthly totals. Open the native GitHub contribution calendar for individual days." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/city-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/city-light.svg">
+  <img src="assets/profile/city-dark.svg" alt="Animated isometric contribution city based on 365 real GitHub contribution days, plus the last 14 daily counts. Click to explore individual days in GitHub." width="100%">
 </picture>
 </a>
 
 [Explore contribution history ↗](https://github.com/aryanassit#js-contribution-activity-description) · [All repositories](https://github.com/aryanassit?tab=repositories) · [Refresh status](https://github.com/aryanassit/aryanassit/actions/workflows/refresh-profile.yml)
 
 <details>
+<summary><strong>Classic calendar &amp; monthly totals</strong></summary>
+
+<a href="https://github.com/aryanassit#js-contribution-activity-description">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/calendar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/calendar-light.svg">
+  <img src="assets/profile/calendar-dark.svg" alt="Past 365 days of GitHub-visible contributions and monthly totals. Open the native GitHub contribution calendar for individual days." width="100%">
+</picture>
+</a>
+
+</details>
+
+<details>
 <summary>Data sources &amp; recent repository activity</summary>
 
 <img src="assets/project-activity.svg" width="100%" alt="Public project metadata, primary languages, and recent repository push dates.">
 
-Contribution figures are based on GitHub-visible activity, and the current streak allows for today's unfinished day. The language panel uses public GitHub language-byte counts when available and otherwise clearly displays the primary-language mix of the four featured repositories. These are repository statistics, not skill rankings or personal lines of code. The workflow refreshes the data daily and publishes only material changes. [Generator documentation](scripts/README.md).
+Contribution figures are based on GitHub-visible activity, and the current streak allows for today's unfinished day. The language panel uses public GitHub language-byte counts when available and otherwise clearly displays the primary-language mix of the four featured repositories. These are repository statistics, not skill rankings or personal lines of code. The workflow attempts refreshed public data every six hours and publishes only material changes (GitHub Actions scheduling can be delayed). The 3D contribution landscape encodes actual daily counts with logarithmic building heights and a 14-day timeline. Hover and per-day drill-down are available in the native GitHub contribution calendar, linked above. [Generator documentation](scripts/README.md).
 
 </details>
 
