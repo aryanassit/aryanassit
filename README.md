@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/weather-banner.png">
-  <img src="assets/profile/weather-banner.gif" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA. Animated sky reflecting the latest verified Gurugram weather snapshot." width="100%">
+  <img src="assets/profile/weather-banner.gif" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA. Animated sky reflecting the latest verified ." width="100%">
 </picture>
 
 <sub>Gurugram weather · <a href="https://open-meteo.com/">Open-Meteo</a> · <a href="https://github.com/aryanassit/aryanassit/actions/workflows/refresh-weather.yml">Weather refresh</a></sub>
