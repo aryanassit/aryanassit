@@ -1,4 +1,4 @@
-name: Update animated local weather
+name: Refresh kinetic profile ambience
 
 on:
   workflow_dispatch:
@@ -28,16 +28,16 @@ jobs:
         run: python3 -c 'from PIL import Image' || python3 -m pip install 'Pillow>=10.1,<14'
       - name: Test weather normalization and animation
         run: python3 -m unittest discover -s scripts -p 'test_weather.py'
-      - name: Refresh verified city weather
+      - name: Refresh ambient conditions
         run: python3 scripts/render_weather.py
-      - name: Publish changed weather
+      - name: Publish changed ambience
         run: |
           git add assets/profile/weather-banner.gif assets/profile/weather-banner.png assets/profile/weather-data.json
           if git diff --cached --quiet; then
-            echo "No weather change."
+            echo "No visible ambience change."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore(profile): update local weather scene"
+          git commit -m "chore(profile): refresh ambient identity"
           git push origin HEAD:main

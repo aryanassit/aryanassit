@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/weather-banner.png">
-  <img src="assets/profile/weather-banner.gif" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA. Animated city weather and original engineering workstation." width="100%">
+  <img src="assets/profile/weather-banner.gif" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA. Kinetic name treatment and rotating three-dimensional identity mark." width="100%">
 </picture>
 
 <p><a href="#technology-stack">Technology stack</a> · <a href="#contributions">Contribution history</a> · <a href="#selected-builds">Selected work</a> · <a href="#credentials">Credentials</a></p>
@@ -192,7 +192,7 @@ My NeuroTrade contribution: React charting and LSTM preprocessing/training.
 <details>
 <summary>Profile implementation &amp; sources</summary>
 
-The animated banner uses city-level [Open-Meteo weather data](https://open-meteo.com/) and a custom looping animation. [Weather update workflow](https://github.com/aryanassit/aryanassit/actions/workflows/refresh-weather.yml). Weather updates hourly when available; contribution and repository data refresh separately. Technology marks from [Devicon](https://github.com/devicons/devicon), [MIT license](assets/devicons/LICENSE). All original profile layout and motion graphics are generated locally. [Generator documentation](scripts/README.md).
+The animated identity is generated from an original procedural 3D mesh. [Open-Meteo](https://open-meteo.com/) influences only ambient background colors, with no forecast or location labels. [Ambient refresh workflow](https://github.com/aryanassit/aryanassit/actions/workflows/refresh-weather.yml) checks hourly; contribution and repository data refresh separately. Technology marks from [Devicon](https://github.com/devicons/devicon), [MIT license](assets/devicons/LICENSE). All original profile layout and motion graphics are generated locally. [Generator documentation](scripts/README.md).
 
 </details>
 

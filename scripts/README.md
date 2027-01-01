@@ -58,25 +58,19 @@ every six hours (subject to GitHub scheduling) and still publishes only
 changed data. All generated views share the existing public snapshot.
 
 
-## Animated local-weather banner
+## Kinetic identity banner
 
-`render_weather.py` fetches Open-Meteo current conditions for approximate public
-coordinates of Gurugram (city center, not a home or precise location). The
-weather code, day/night, cloud amount, and temperature determine a 48-frame
-looping animated GIF. Night skies, drifting clouds, fog, rain, and snow have
-distinct visual treatments. The observation time is displayed in IST.
-A static PNG is available for reduced-motion preferences. The banner depicts a
-stylized city skyline, not a photograph or live camera feed.
-
-The dedicated workflow runs hourly and only publishes materially changed
-weather or a refreshed verified observation after six hours. On network
-failure, it retains the last verified timestamp and graphics; it never
-invents weather. The profile uses a GIF rather than relying on JavaScript or
-SVG animation support in GitHub's rendering environment. The weather model
-and current weather fields are documented at https://open-meteo.com/en/docs.
+`render_weather.py` generates an original 48-frame animated identity with
+a perspective-projected, depth-sorted 3D ribbon sculpture, animated name
+highlight, and orbiting accent. City-level Open-Meteo conditions influence
+only the abstract ambient palette and particle texture. The banner never
+shows a place name, temperature, forecast, timestamp, or weather icon.
+The hourly workflow retains the last good scene on network failure, and
+only publishes changes when the visible ambient conditions change.
+The static PNG supports reduced-motion preferences; the GIF plays directly
+inside GitHub without JavaScript. Source: https://open-meteo.com/en/docs.
 
 Local: `python3 -m pip install Pillow`, then `python3 scripts/render_weather.py`.
-
 
 ## Engineering identity & toolkit
 
@@ -85,6 +79,6 @@ and contact artwork. The artwork uses locally vendored Devicon brand marks
 (MIT license in `assets/devicons/LICENSE`); shapes and layout are original.
 The profile's grouped stack remains an inventory of technologies used or
 studied, not a proficiency ranking. Project details and evidence remain in
-expandable native Markdown. The weather renderer also draws an original
-isometric animated workstation; no external image or fonts are requested
+expandable native Markdown. The ambient renderer draws an original
+animated 3D sculpture; no external image or fonts are requested
 during page rendering.
