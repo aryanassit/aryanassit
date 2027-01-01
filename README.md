@@ -5,40 +5,6 @@
   <img src="assets/profile/weather-banner.gif" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA. Animated city weather and original engineering workstation." width="100%">
 </picture>
 
-<p align="center">
-<a href="https://github.com/aryanassit/Portfolio"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-portfolio-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-portfolio-light.svg">
-  <img src="assets/profile/contact-portfolio-dark.svg" alt="Portfolio" width="19.4%">
-</picture></a>
-<a href="https://github.com/aryanassit/Portfolio/blob/main/assets/Aryan-Sharma-Resume.pdf"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-resume-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-resume-light.svg">
-  <img src="assets/profile/contact-resume-dark.svg" alt="Résumé PDF" width="19.4%">
-</picture></a>
-<a href="https://www.linkedin.com/in/aryan-sharma-584a16378/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-linkedin-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-linkedin-light.svg">
-  <img src="assets/profile/contact-linkedin-dark.svg" alt="LinkedIn" width="19.4%">
-</picture></a>
-<a href="https://leetcode.com/u/aryannsharma01/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-leetcode-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-leetcode-light.svg">
-  <img src="assets/profile/contact-leetcode-dark.svg" alt="LeetCode" width="19.4%">
-</picture></a>
-<a href="mailto:aryanassit@gmail.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-email-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-email-light.svg">
-  <img src="assets/profile/contact-email-dark.svg" alt="Email" width="19.4%">
-</picture></a>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/brief-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/brief-light.svg">
-  <img src="assets/profile/brief-dark.svg" alt="From interfaces to intelligent systems. B.Tech Computer Science at K.R. Mangalam University; full-stack and applied AI; Microsoft AZ-900 certified." width="100%">
-</picture>
-
 <p><a href="#technology-stack">Technology stack</a> · <a href="#contributions">Contribution history</a> · <a href="#selected-builds">Selected work</a> · <a href="#credentials">Credentials</a></p>
 </div>
 
@@ -229,3 +195,41 @@ My NeuroTrade contribution: React charting and LSTM preprocessing/training.
 The animated banner uses city-level [Open-Meteo weather data](https://open-meteo.com/) and a custom looping animation. [Weather update workflow](https://github.com/aryanassit/aryanassit/actions/workflows/refresh-weather.yml). Weather updates hourly when available; contribution and repository data refresh separately. Technology marks from [Devicon](https://github.com/devicons/devicon), [MIT license](assets/devicons/LICENSE). All original profile layout and motion graphics are generated locally. [Generator documentation](scripts/README.md).
 
 </details>
+
+<div align="center">
+
+<p align="center">
+<a href="https://github.com/aryanassit/Portfolio"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-portfolio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-portfolio-light.svg">
+  <img src="assets/profile/contact-portfolio-dark.svg" alt="Portfolio" width="19.4%">
+</picture></a>
+<a href="https://github.com/aryanassit/Portfolio/blob/main/assets/Aryan-Sharma-Resume.pdf"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-resume-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-resume-light.svg">
+  <img src="assets/profile/contact-resume-dark.svg" alt="Résumé PDF" width="19.4%">
+</picture></a>
+<a href="https://www.linkedin.com/in/aryan-sharma-584a16378/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-linkedin-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-linkedin-light.svg">
+  <img src="assets/profile/contact-linkedin-dark.svg" alt="LinkedIn" width="19.4%">
+</picture></a>
+<a href="https://leetcode.com/u/aryannsharma01/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-leetcode-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-leetcode-light.svg">
+  <img src="assets/profile/contact-leetcode-dark.svg" alt="LeetCode" width="19.4%">
+</picture></a>
+<a href="mailto:aryanassit@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-email-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-email-light.svg">
+  <img src="assets/profile/contact-email-dark.svg" alt="Email" width="19.4%">
+</picture></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/brief-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/brief-light.svg">
+  <img src="assets/profile/brief-dark.svg" alt="From interfaces to intelligent systems. B.Tech Computer Science at K.R. Mangalam University; full-stack and applied AI; Microsoft AZ-900 certified." width="100%">
+</picture>
+
+</div>
