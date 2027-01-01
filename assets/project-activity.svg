@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" role="img" aria-labelledby="title desc">
   <title id="title">Selected project repository activity</title>
-  <desc id="desc">Portfolio: Owned repository, CSS, last push 2026-12-31; FinTrack: Owned repository, JavaScript, last push 2026-12-19; MockStar: Owned · team project, TypeScript, last push 2026-08-03; NeuroTrade AI: Owned · team project, JavaScript, last push 2026-06-19. Dates in UTC; repository activity includes collaborators and automation.</desc>
+  <desc id="desc">Portfolio: Owned repository, CSS, last push 2027-01-01; FinTrack: Owned repository, JavaScript, last push 2026-12-19; MockStar: Owned · team project, TypeScript, last push 2026-08-03; NeuroTrade AI: Owned · team project, JavaScript, last push 2026-06-19. Dates in UTC; repository activity includes collaborators and automation.</desc>
   <style>
     text {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;}
     .project {fill:#f0f6fc;font-size:17px;font-weight:650;}
@@ -20,7 +20,7 @@
   <text x="57" y="115" class="project">Portfolio</text>
   <text x="340" y="115" class="label">Owned repository</text>
   <text x="612" y="115" class="label">CSS</text>
-  <text x="915" y="115" text-anchor="end" class="date">2026-12-31</text>
+  <text x="915" y="115" text-anchor="end" class="date">2027-01-01</text>
   <rect x="25" y="136" width="910" height="40" rx="7" fill="#111d2a"/>
   <circle cx="44" cy="156" r="4" fill="#74dfcb"/>
   <text x="57" y="160" class="project">FinTrack</text>
