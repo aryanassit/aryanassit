@@ -1,11 +1,11 @@
 {
   "basis": "bytes",
   "values": {
-    "CSS": 89781,
-    "HTML": 59306,
-    "JavaScript": 63058,
+    "CSS": 95302,
+    "HTML": 64914,
+    "JavaScript": 74096,
     "Procfile": 23,
-    "Python": 72884,
+    "Python": 73218,
     "TypeScript": 157554
   }
 }
