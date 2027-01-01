@@ -5,8 +5,7 @@
   <img src="assets/profile/weather-banner.gif" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA. Kinetic name treatment and rotating three-dimensional identity mark." width="100%">
 </picture>
 
-<p><a href="#technology-stack">Technology stack</a> · <a href="#contributions">Contribution history</a> · <a href="#selected-builds">Selected work</a> · <a href="#credentials">Credentials</a></p>
-</div>
+
 
 ## Technology stack
 
