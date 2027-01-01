@@ -5,6 +5,7 @@
   <img src="assets/profile/weather-banner.gif" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA. Animated city weather and original engineering workstation." width="100%">
 </picture>
 
+<p align="center">
 <a href="https://github.com/aryanassit/Portfolio"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-portfolio-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-portfolio-light.svg">
@@ -30,6 +31,7 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-email-light.svg">
   <img src="assets/profile/contact-email-dark.svg" alt="Email" width="19.4%">
 </picture></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/brief-dark.svg">
@@ -173,7 +175,6 @@ Contribution figures are based on GitHub-visible activity, and the current strea
 ## Selected builds
 
 <div align="center">
-
 <a href="https://github.com/aryanassit/MOCKSTAR"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/build-mockstar-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/profile/build-mockstar-light.svg">
@@ -194,7 +195,6 @@ Contribution figures are based on GitHub-visible activity, and the current strea
   <source media="(prefers-color-scheme: light)" srcset="assets/profile/build-portfolio-light.svg">
   <img src="assets/profile/build-portfolio-dark.svg" alt="Portfolio · technical case studies" width="49%">
 </picture></a>
-
 </div>
 
 **Live demos:** [MockStar](https://mockstar-7414.vercel.app/) · [NeuroTrade AI](https://www.neurotradeai.tech/)
