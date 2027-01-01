@@ -2,68 +2,50 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/weather-banner.png">
-  <img src="assets/profile/weather-banner.gif" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA. Animated sky reflecting the latest verified ." width="100%">
+  <img src="assets/profile/weather-banner.gif" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA. Animated city weather and original engineering workstation." width="100%">
 </picture>
 
+<a href="https://github.com/aryanassit/Portfolio"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-portfolio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-portfolio-light.svg">
+  <img src="assets/profile/contact-portfolio-dark.svg" alt="Portfolio" width="19.4%">
+</picture></a>
+<a href="https://github.com/aryanassit/Portfolio/blob/main/assets/Aryan-Sharma-Resume.pdf"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-resume-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-resume-light.svg">
+  <img src="assets/profile/contact-resume-dark.svg" alt="Résumé PDF" width="19.4%">
+</picture></a>
+<a href="https://www.linkedin.com/in/aryan-sharma-584a16378/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-linkedin-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-linkedin-light.svg">
+  <img src="assets/profile/contact-linkedin-dark.svg" alt="LinkedIn" width="19.4%">
+</picture></a>
+<a href="https://leetcode.com/u/aryannsharma01/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-leetcode-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-leetcode-light.svg">
+  <img src="assets/profile/contact-leetcode-dark.svg" alt="LeetCode" width="19.4%">
+</picture></a>
+<a href="mailto:aryanassit@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-email-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-email-light.svg">
+  <img src="assets/profile/contact-email-dark.svg" alt="Email" width="19.4%">
+</picture></a>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/brief-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/brief-light.svg">
+  <img src="assets/profile/brief-dark.svg" alt="From interfaces to intelligent systems. B.Tech Computer Science at K.R. Mangalam University; full-stack and applied AI; Microsoft AZ-900 certified." width="100%">
+</picture>
 
-  <p>
-    <a href="https://github.com/aryanassit/Portfolio"><strong>Portfolio</strong></a> ·
-    <a href="https://github.com/aryanassit/Portfolio/blob/main/assets/Aryan-Sharma-Resume.pdf"><strong>Résumé</strong></a> ·
-    <a href="https://www.linkedin.com/in/aryan-sharma-584a16378/">LinkedIn</a> ·
-    <a href="https://leetcode.com/u/aryannsharma01/">LeetCode</a> ·
-    <a href="mailto:aryanassit@gmail.com">Email</a>
-  </p>
-
-<p><a href="#contributions">Contributions</a> · <a href="#technology-stack">Tech stack</a> · <a href="#selected-builds">Selected work</a> · <a href="#credentials">Credentials</a></p>
+<p><a href="#technology-stack">Technology stack</a> · <a href="#contributions">Contribution history</a> · <a href="#selected-builds">Selected work</a> · <a href="#credentials">Credentials</a></p>
 </div>
-
-## Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/stats-light.svg">
-  <img src="assets/profile/stats-dark.svg" alt="Public GitHub contribution metrics and language composition across four featured public repositories" width="100%">
-</picture>
-
-<a href="https://github.com/aryanassit#js-contribution-activity-description">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/city-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/city-light.svg">
-  <img src="assets/profile/city-dark.svg" alt="Animated isometric contribution city based on 365 real GitHub contribution days, plus the last 14 daily counts. Click to explore individual days in GitHub." width="100%">
-</picture>
-</a>
-
-[Explore contribution history ↗](https://github.com/aryanassit#js-contribution-activity-description) · [All repositories](https://github.com/aryanassit?tab=repositories) · [Refresh status](https://github.com/aryanassit/aryanassit/actions/workflows/refresh-profile.yml)
-
-<details>
-<summary><strong>Classic calendar &amp; monthly totals</strong></summary>
-
-<a href="https://github.com/aryanassit#js-contribution-activity-description">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/calendar-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/calendar-light.svg">
-  <img src="assets/profile/calendar-dark.svg" alt="Past 365 days of GitHub-visible contributions and monthly totals. Open the native GitHub contribution calendar for individual days." width="100%">
-</picture>
-</a>
-
-</details>
-
-<details>
-<summary>Data sources &amp; recent repository activity</summary>
-
-<img src="assets/project-activity.svg" width="100%" alt="Public project metadata, primary languages, and recent repository push dates.">
-
-Contribution figures are based on GitHub-visible activity, and the current streak allows for today's unfinished day. The language panel uses public GitHub language-byte counts when available and otherwise clearly displays the primary-language mix of the four featured repositories. These are repository statistics, not skill rankings or personal lines of code. The workflow attempts refreshed public data every six hours and publishes only material changes (GitHub Actions scheduling can be delayed). The 3D contribution landscape encodes actual daily counts with logarithmic building heights and a 14-day timeline. Hover and per-day drill-down are available in the native GitHub contribution calendar, linked above. [Generator documentation](scripts/README.md).
-
-</details>
 
 ## Technology stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/stack-light.svg">
-  <img src="assets/profile/stack-dark.svg" alt="Technology atlas: languages; frontend; backend and APIs; data and storage; applied AI and ML; developer tooling and cloud. Expand the next section for text and clickable skill badges." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/atlas-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/atlas-light.svg">
+  <img src="assets/profile/atlas-dark.svg" alt="Engineering toolkit: technology logos grouped into languages, interface engineering, backend and API, data, applied AI, and developer workflow. Expand the individual skill links below." width="100%">
 </picture>
 
 <details>
@@ -148,7 +130,77 @@ Contribution figures are based on GitHub-visible activity, and the current strea
 
 **Core CS:** Java DSA · OOP · DBMS · Operating systems. Currently strengthening system design, backend architecture and testing through projects and [coding practice](https://leetcode.com/u/aryannsharma01/).
 
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/stats-light.svg">
+  <img src="assets/profile/stats-dark.svg" alt="Public GitHub contribution metrics and language composition across four featured public repositories" width="100%">
+</picture>
+
+<a href="https://github.com/aryanassit#js-contribution-activity-description">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/city-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/city-light.svg">
+  <img src="assets/profile/city-dark.svg" alt="Animated isometric contribution city based on 365 real GitHub contribution days, plus the last 14 daily counts. Click to explore individual days in GitHub." width="100%">
+</picture>
+</a>
+
+[Explore contribution history ↗](https://github.com/aryanassit#js-contribution-activity-description) · [All repositories](https://github.com/aryanassit?tab=repositories) · [Refresh status](https://github.com/aryanassit/aryanassit/actions/workflows/refresh-profile.yml)
+
+<details>
+<summary><strong>Classic calendar &amp; monthly totals</strong></summary>
+
+<a href="https://github.com/aryanassit#js-contribution-activity-description">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/calendar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/calendar-light.svg">
+  <img src="assets/profile/calendar-dark.svg" alt="Past 365 days of GitHub-visible contributions and monthly totals. Open the native GitHub contribution calendar for individual days." width="100%">
+</picture>
+</a>
+
+</details>
+
+<details>
+<summary>Data sources &amp; recent repository activity</summary>
+
+<img src="assets/project-activity.svg" width="100%" alt="Public project metadata, primary languages, and recent repository push dates.">
+
+Contribution figures are based on GitHub-visible activity, and the current streak allows for today's unfinished day. The language panel uses public GitHub language-byte counts when available and otherwise clearly displays the primary-language mix of the four featured repositories. These are repository statistics, not skill rankings or personal lines of code. The workflow attempts refreshed public data every six hours and publishes only material changes (GitHub Actions scheduling can be delayed). The 3D contribution landscape encodes actual daily counts with logarithmic building heights and a 14-day timeline. Hover and per-day drill-down are available in the native GitHub contribution calendar, linked above. [Generator documentation](scripts/README.md).
+
+</details>
+
 ## Selected builds
+
+<div align="center">
+
+<a href="https://github.com/aryanassit/MOCKSTAR"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/build-mockstar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/build-mockstar-light.svg">
+  <img src="assets/profile/build-mockstar-dark.svg" alt="MockStar · AI interview practice" width="49%">
+</picture></a>
+<a href="https://github.com/aryanassit/NeuroTrade_AI"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/build-neurotrade-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/build-neurotrade-light.svg">
+  <img src="assets/profile/build-neurotrade-dark.svg" alt="NeuroTrade AI · financial ML dashboard" width="49%">
+</picture></a>
+<a href="https://github.com/aryanassit/FINTRACK_PROJECT"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/build-fintrack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/build-fintrack-light.svg">
+  <img src="assets/profile/build-fintrack-dark.svg" alt="FinTrack · finance tracking" width="49%">
+</picture></a>
+<a href="https://github.com/aryanassit/Portfolio"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/build-portfolio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/build-portfolio-light.svg">
+  <img src="assets/profile/build-portfolio-dark.svg" alt="Portfolio · technical case studies" width="49%">
+</picture></a>
+
+</div>
+
+**Live demos:** [MockStar](https://mockstar-7414.vercel.app/) · [NeuroTrade AI](https://www.neurotradeai.tech/)
+
+<details>
+<summary>Project evidence &amp; engineering contributions</summary>
 
 - **[MockStar](https://github.com/aryanassit/MOCKSTAR)** — AI interview practice · [Demo](https://mockstar-7414.vercel.app/) · [My frontend work](https://github.com/aryanassit/MOCKSTAR/blob/main/ai-mock-interview/app/interview/page.tsx)
 - **[NeuroTrade AI](https://github.com/aryanassit/NeuroTrade_AI)** — educational ML dashboard · [Demo](https://www.neurotradeai.tech/) · [Team source](https://github.com/LUcky220529/AI-Driven-Stock-Market-Sentiment-Prediction-System)
@@ -156,6 +208,10 @@ Contribution figures are based on GitHub-visible activity, and the current strea
 - **[Portfolio](https://github.com/aryanassit/Portfolio)** — technical case studies · [Quality checks](https://github.com/aryanassit/Portfolio/tree/main/scripts)
 
 [Architecture, individual contributions and project trade-offs](docs/project-notes.md) · MockStar and NeuroTrade are team projects.
+
+My NeuroTrade contribution: React charting and LSTM preprocessing/training.
+
+</details>
 
 ## Credentials
 
@@ -166,3 +222,10 @@ Contribution figures are based on GitHub-visible activity, and the current strea
 - Goldman Sachs Controllers Job Simulation · Forage, 2026
 
 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/aryan-sharma-584a16378/) · [Email](mailto:aryanassit@gmail.com)
+
+<details>
+<summary>Profile implementation &amp; sources</summary>
+
+The animated banner uses city-level [Open-Meteo weather data](https://open-meteo.com/) and a custom looping animation. [Weather update workflow](https://github.com/aryanassit/aryanassit/actions/workflows/refresh-weather.yml). Weather updates hourly when available; contribution and repository data refresh separately. Technology marks from [Devicon](https://github.com/devicons/devicon), [MIT license](assets/devicons/LICENSE). All original profile layout and motion graphics are generated locally. [Generator documentation](scripts/README.md).
+
+</details>

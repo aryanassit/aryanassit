@@ -9,7 +9,8 @@ text{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;fill:#f3f3f
 @keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.drift{animation:none}}
 </style>
-<rect x="1" y="1" width="958" height="578" rx="18" fill="#101421" stroke="#30394f" stroke-width="1.5"/>
+<defs><linearGradient id="profile-base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252445"/><stop offset=".34" stop-color="#101421"/><stop offset=".72" stop-color="#101421"/><stop offset="1" stop-color="#153a39"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="578" rx="18" fill="url(#profile-base)" stroke="#30394f" stroke-width="1.5"/>
 <defs><linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252445"/><stop offset="1" stop-color="#153a39"/></linearGradient>
     <linearGradient id="pulsebar" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#b6a8ff"/><stop offset="1" stop-color="#77e4cb"/></linearGradient></defs>
     <style>.recent{animation:signal-flicker 3.4s ease-in-out infinite alternate;}@keyframes signal-flicker{from{opacity:.66}to{opacity:1}}@media(prefers-reduced-motion:reduce){.recent{animation:none}}</style>

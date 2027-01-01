@@ -141,7 +141,7 @@ def render_frame(s,index):
         d.line((x-22,y+8,x,y),fill=(140,177,224),width=2)
         d.ellipse((x-2,y-2,x+2,y+2),fill=(236,250,255))
     # Shaded celestial sphere with animated orbit.
-    cx,cy=786,105
+    cx,cy=853,83
     glow=Image.new("RGBA",(W,H))
     gd=ImageDraw.Draw(glow)
     for r in range(85,30,-5):
@@ -149,13 +149,13 @@ def render_frame(s,index):
     img.alpha_composite(glow.filter(ImageFilter.GaussianBlur(17)))
     d=ImageDraw.Draw(img)
     moon=((154,168,186) if code>=3 else (229,230,218)) if night else ((214,194,159) if code>=3 else (255,218,123))
-    for r in range(53,0,-1):
-        c=blend((115,144,184) if night else (231,139,76),moon,1-r/64)
+    for r in range(42,0,-1):
+        c=blend((115,144,184) if night else (231,139,76),moon,1-r/52)
         d.ellipse((cx-r,cy-r,cx+r,cy+r),fill=c)
     if night and code<=2:
-        d.ellipse((765,78,779,90),fill=(176,192,209))
-        d.ellipse((807,120,817,128),fill=(169,187,208))
-        d.ellipse((770,120,782,131),fill=(184,197,210))
+        d.ellipse((832,61,846,73),fill=(176,192,209))
+        d.ellipse((874,98,884,106),fill=(169,187,208))
+        d.ellipse((837,98,849,109),fill=(184,197,210))
     # Orbit paths are intentionally high contrast and visibly animate.
     overlay=Image.new("RGBA",(W,H)); od=ImageDraw.Draw(overlay)
     pts=[(cx+105*math.cos(a)*.92-41*math.sin(a)*.39,
@@ -186,6 +186,35 @@ def render_frame(s,index):
         if night and i%3!=0:
             for j in range(1,3):
                 d.rectangle((x+5,H-bh+6+j*7,x+8,H-bh+9+j*7),fill=(190,163,96))
+    # Original isometric engineering workstation in the foreground.
+    # The screen is a tilted plane with a real moving typing/terminal sequence.
+    platform=Image.new("RGBA",(W,H)); pd=ImageDraw.Draw(platform)
+    pd.polygon([(674,225),(790,183),(916,218),(799,259)],fill=(36,52,76,235))
+    pd.polygon([(674,225),(799,259),(799,263),(674,237)],fill=(15,24,42,255))
+    pd.polygon([(799,259),(916,218),(916,231),(799,263)],fill=(25,42,61,255))
+    pd.line([(674,225),(790,183),(916,218),(799,259),(674,225)],fill=(119,180,202,190),width=2)
+    # Laptop base, slanted keyboard, and dimensional screen bezel.
+    pd.polygon([(705,204),(832,176),(884,207),(757,239)],fill=(18,28,45,255))
+    pd.polygon([(705,204),(757,239),(884,207),(884,213),(757,246),(705,211)],fill=(10,18,32,255))
+    pd.polygon([(704,201),(831,174),(884,205),(757,237)],fill=(70,91,111,255))
+    pd.polygon([(718,204),(826,180),(858,200),(750,226)],fill=(30,43,63,255))
+    for row in range(3):
+        for col in range(8):
+            x=727+col*12+row*9; y=204-col*2.6+row*7
+            pd.polygon([(x,y),(x+8,y-2),(x+13,y+1),(x+5,y+3)],fill=(118,157,176,170))
+    pd.polygon([(706,204),(701,130),(829,103),(832,176)],fill=(12,20,35,255))
+    pd.polygon([(710,196),(706,134),(825,109),(828,171)],fill=(22,49,64,255))
+    pd.line([(706,134),(825,109),(828,171),(710,196),(706,134)],fill=(143,224,214,225),width=2)
+    # Visible looping code reveal. The lines are abstract decoration, not pretend metrics.
+    for j,ln in enumerate((71,44,81,55,62)):
+        ox=716+(j%2)*7; oy=144+j*9
+        progress=.5+.5*math.sin(theta+j*.9)
+        length=max(7,int(ln*(.4+.6*progress)))
+        pd.line((ox,oy,ox+length,oy-length*.21),fill=((119,231,206,255) if j%2==0 else (181,163,255,255)),width=2)
+    cursor_x=717+int(70*(.5+.5*math.sin(theta)))
+    cursor_y=180-(cursor_x-717)*.21
+    pd.line((cursor_x,cursor_y-4,cursor_x,cursor_y+3),fill=(236,255,247,255),width=2)
+    img.alpha_composite(platform)
     # Entire banner has a true weather sky; the translucent scrim keeps text legible.
     mask=Image.new("RGBA",(W,H))
     md=ImageDraw.Draw(mask)
@@ -194,11 +223,17 @@ def render_frame(s,index):
         md.line((x,0,x,H),fill=(12,19,34,alpha))
     img.alpha_composite(mask)
     d=ImageDraw.Draw(img)
-    d.text((34,22),"@aryanassit",font=font(14,mono=True),fill=(126,238,212))
+    d.text((34,22),"@aryanassit  /  ENGINEERING",font=font(14,mono=True),fill=(126,238,212))
     d.text((31,48),"Aryan Sharma",font=font(50,True),fill=(246,249,255),stroke_width=0)
     d.text((34,114),"Full-stack developer · Applied AI",font=font(23,True),fill=(235,242,250))
     d.text((35,153),"Web systems, intelligent interfaces, and Java DSA.",font=font(16),fill=(188,206,224))
     d.line((35,192,525,192),fill=(101,128,153),width=1)
+    # Flowing accent along the divider, visible even when reduced weather animation.
+    travel=int(145*(1+math.sin(theta)))
+    for i in range(126):
+        q=i/125
+        color=blend((172,151,245),(101,235,206),q)
+        d.line((35+travel+i,192,35+travel+i,193),fill=color,width=2)
     d.rounded_rectangle((34,211,529,249),radius=10,fill=(26,46,62),outline=(88,139,158),width=1)
     d.ellipse((47,224,57,234),fill=(119,237,205))
     temp=round(s["temperature_c"])

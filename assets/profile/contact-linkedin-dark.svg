@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="189" height="65" viewBox="0 0 189 65" role="img" aria-labelledby="title desc">
+<title id="title">LinkedIn</title><desc id="desc">LinkedIn: network</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;fill:#f3f3fb;}
+.muted{fill:#aeb8cf;}
+.mono{font-family:ui-monospace,'Cascadia Code',Consolas,monospace;}
+.eyebrow{font-size:13px;font-weight:650;letter-spacing:2px;}
+.drift{animation:breathe 5s ease-in-out 2;}
+@keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.drift{animation:none}}
+</style>
+<defs><linearGradient id="profile-base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252445"/><stop offset=".34" stop-color="#101421"/><stop offset=".72" stop-color="#101421"/><stop offset="1" stop-color="#153a39"/></linearGradient></defs>
+<rect x="1" y="1" width="187" height="63" rx="18" fill="url(#profile-base)" stroke="#30394f" stroke-width="1.5"/>
+<defs>
+<linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252445"/><stop offset=".45" stop-color="#101421"/><stop offset="1" stop-color="#153a39"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#b6a8ff"/><stop offset=".5" stop-color="#77e4cb"/><stop offset="1" stop-color="#f8a295"/></linearGradient>
+</defs><rect x="2" y="2" width="185" height="61" rx="12" fill="url(#wash)"/><g transform="translate(11 18) scale(0.9642857142857143)" fill="none" stroke="#77e4cb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="4"/><path d="M3 24v-4q0-6 7-6t7 6v4m2-19q6 0 6 4t-5 4m0 3q6 1 6 7"/></g><text x="48" y="27" font-size="17" font-weight="700">LinkedIn</text><text x="48" y="45" font-size="12" font-weight="500" class="muted">network</text><path d="M166 12h11v11m0-11-12 12" fill="none" stroke="#77e4cb" stroke-width="1.7" stroke-linecap="round"/>
+</svg>

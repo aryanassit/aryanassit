@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="162" viewBox="0 0 960 162" role="img" aria-labelledby="title desc">
+<title id="title">Engineering profile</title><desc id="desc">B.Tech Computer Science at K.R. Mangalam University. Full-stack and applied AI. Microsoft Azure Fundamentals certified.</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;fill:#20223a;}
+.muted{fill:#535d74;}
+.mono{font-family:ui-monospace,'Cascadia Code',Consolas,monospace;}
+.eyebrow{font-size:13px;font-weight:650;letter-spacing:2px;}
+.drift{animation:breathe 5s ease-in-out 2;}
+@keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.drift{animation:none}}
+</style>
+<defs><linearGradient id="profile-base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6e0fc"/><stop offset=".34" stop-color="#f8f8ff"/><stop offset=".72" stop-color="#f8f8ff"/><stop offset="1" stop-color="#d4f3ea"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="160" rx="18" fill="url(#profile-base)" stroke="#d1d5e7" stroke-width="1.5"/>
+<defs>
+<linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6e0fc"/><stop offset=".45" stop-color="#f8f8ff"/><stop offset="1" stop-color="#d4f3ea"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5c48b9"/><stop offset=".5" stop-color="#087d70"/><stop offset="1" stop-color="#a74c45"/></linearGradient>
+</defs><rect x="2" y="2" width="956" height="158" rx="16" fill="url(#wash)"/><text x="27" y="35" font-size="25" font-weight="750">From interfaces to intelligent systems.</text><text x="27" y="61" font-size="15" font-weight="500" class="muted">I build React interfaces, connect APIs, and explore applied machine learning.</text><path d="M28 78H930" stroke="#d1d5e7"/><path d="M28 78H208" stroke="url(#accent)" stroke-width="2"/><text x="28" y="99" font-size="10.5" font-weight="650" class="eyebrow" style="fill:#5c48b9">EDUCATION</text><text x="28" y="122" font-size="17" font-weight="700">B.Tech · Computer Science</text><text x="28" y="144" font-size="13" font-weight="500" class="muted">K.R. Mangalam University</text><path d="M331 91V145" stroke="#d1d5e7"/><text x="350" y="99" font-size="10.5" font-weight="650" class="eyebrow" style="fill:#087d70">ENGINEERING FOCUS</text><text x="350" y="122" font-size="17" font-weight="700">Full-stack + applied AI</text><text x="350" y="144" font-size="13" font-weight="500" class="muted">Web systems · ML · backend</text><path d="M655 91V145" stroke="#d1d5e7"/><text x="674" y="99" font-size="10.5" font-weight="650" class="eyebrow" style="fill:#a74c45">CREDENTIAL</text><text x="674" y="122" font-size="17" font-weight="700">Microsoft AZ-900</text><text x="674" y="144" font-size="13" font-weight="500" class="muted">Azure Fundamentals certified</text>
+</svg>

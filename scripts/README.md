@@ -76,3 +76,15 @@ SVG animation support in GitHub's rendering environment. The weather model
 and current weather fields are documented at https://open-meteo.com/en/docs.
 
 Local: `python3 -m pip install Pillow`, then `python3 scripts/render_weather.py`.
+
+
+## Engineering identity & toolkit
+
+`render_identity.py` generates paired dark/light identity, skills, project
+and contact artwork. The artwork uses locally vendored Devicon brand marks
+(MIT license in `assets/devicons/LICENSE`); shapes and layout are original.
+The profile's grouped stack remains an inventory of technologies used or
+studied, not a proficiency ranking. Project details and evidence remain in
+expandable native Markdown. The weather renderer also draws an original
+isometric animated workstation; no external image or fonts are requested
+during page rendering.

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="478" height="112" viewBox="0 0 478 112" role="img" aria-labelledby="title desc">
+<title id="title">NeuroTrade AI</title><desc id="desc">NeuroTrade AI: Financial ML dashboard. React · LSTM. Open the repository.</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;fill:#20223a;}
+.muted{fill:#535d74;}
+.mono{font-family:ui-monospace,'Cascadia Code',Consolas,monospace;}
+.eyebrow{font-size:13px;font-weight:650;letter-spacing:2px;}
+.drift{animation:breathe 5s ease-in-out 2;}
+@keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.drift{animation:none}}
+</style>
+<defs><linearGradient id="profile-base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6e0fc"/><stop offset=".34" stop-color="#f8f8ff"/><stop offset=".72" stop-color="#f8f8ff"/><stop offset="1" stop-color="#d4f3ea"/></linearGradient></defs>
+<rect x="1" y="1" width="476" height="110" rx="18" fill="url(#profile-base)" stroke="#d1d5e7" stroke-width="1.5"/>
+<defs>
+<linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6e0fc"/><stop offset=".45" stop-color="#f8f8ff"/><stop offset="1" stop-color="#d4f3ea"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5c48b9"/><stop offset=".5" stop-color="#087d70"/><stop offset="1" stop-color="#a74c45"/></linearGradient>
+</defs><rect x="2" y="2" width="474" height="108" rx="15" fill="url(#wash)"/><rect x="16" y="15" width="68" height="81" rx="12" fill="#eeeff9" stroke="#d1d5e7"/><path d="M26 86L74 26" stroke="#5c48b9" opacity=".2"/><g transform="translate(31 36) scale(1.3571428571428572)" fill="none" stroke="#5c48b9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v20h23M5 20l5-7 5 3 5-10 5 4"/><circle cx="20" cy="6" r="2"/></g><text x="99" y="34" font-size="23" font-weight="750">NeuroTrade AI</text><text x="99" y="57" font-size="15" font-weight="500" class="muted">Financial ML dashboard</text><text x="99" y="84" font-size="13" font-weight="600" class="mono" style="fill:#5c48b9">React · LSTM</text><path d="M441 23h14v14m0-14-16 16" fill="none" stroke="#5c48b9" stroke-width="2" stroke-linecap="round"/>
+</svg>

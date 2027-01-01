@@ -15,6 +15,7 @@ from urllib.request import Request, urlopen
 
 from update_activity import PROJECTS, fetch, write_if_changed
 from render_dimension import dimension_header, landscape, shade
+from render_identity import generate
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets" / "profile"
@@ -53,7 +54,8 @@ text{{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;fill:{t['f
 @keyframes breathe{{0%,100%{{opacity:.55}}50%{{opacity:1}}}}
 @media(prefers-reduced-motion:reduce){{.drift{{animation:none}}}}
 </style>
-<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="18" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1.5"/>
+<defs><linearGradient id="profile-base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{t['wash']}"/><stop offset=".34" stop-color="{t['bg']}"/><stop offset=".72" stop-color="{t['bg']}"/><stop offset="1" stop-color="{t['wash2']}"/></linearGradient></defs>
+<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="18" fill="url(#profile-base)" stroke="{t['border']}" stroke-width="1.5"/>
 {inner}
 </svg>
 '''
@@ -266,6 +268,9 @@ def main():
     days=read_days(ROOT/"assets"/"contributions.svg")
     mix=mix_data()
     for mode,t in THEMES.items():
+        for name,content in generate(t,svg,txt).items():
+            ET.fromstring(content)
+            write_if_changed(OUT/f"{name}-{mode}.svg",content)
         for name,content in (("header",dimension_header(t,svg,txt)),("stack",stack(t)),("stats",stats(days,mix,t)),("calendar",calendar(days,t)),("city",landscape(days,t,svg,txt))):
             ET.fromstring(content)
             write_if_changed(OUT/f"{name}-{mode}.svg",content)

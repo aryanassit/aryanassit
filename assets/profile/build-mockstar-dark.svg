@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="478" height="112" viewBox="0 0 478 112" role="img" aria-labelledby="title desc">
+<title id="title">MockStar</title><desc id="desc">MockStar: AI interview practice. Next.js · Gemini API. Open the repository.</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;fill:#f3f3fb;}
+.muted{fill:#aeb8cf;}
+.mono{font-family:ui-monospace,'Cascadia Code',Consolas,monospace;}
+.eyebrow{font-size:13px;font-weight:650;letter-spacing:2px;}
+.drift{animation:breathe 5s ease-in-out 2;}
+@keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.drift{animation:none}}
+</style>
+<defs><linearGradient id="profile-base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252445"/><stop offset=".34" stop-color="#101421"/><stop offset=".72" stop-color="#101421"/><stop offset="1" stop-color="#153a39"/></linearGradient></defs>
+<rect x="1" y="1" width="476" height="110" rx="18" fill="url(#profile-base)" stroke="#30394f" stroke-width="1.5"/>
+<defs>
+<linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252445"/><stop offset=".45" stop-color="#101421"/><stop offset="1" stop-color="#153a39"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#b6a8ff"/><stop offset=".5" stop-color="#77e4cb"/><stop offset="1" stop-color="#f8a295"/></linearGradient>
+</defs><rect x="2" y="2" width="474" height="108" rx="15" fill="url(#wash)"/><rect x="16" y="15" width="68" height="81" rx="12" fill="#191e30" stroke="#30394f"/><path d="M26 86L74 26" stroke="#77e4cb" opacity=".2"/><g transform="translate(31 36) scale(1.3571428571428572)" fill="none" stroke="#77e4cb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h3l3-7 4 14 4-16 4 9h4"/><circle cx="14" cy="14" r="13" opacity=".35"/></g><text x="99" y="34" font-size="23" font-weight="750">MockStar</text><text x="99" y="57" font-size="15" font-weight="500" class="muted">AI interview practice</text><text x="99" y="84" font-size="13" font-weight="600" class="mono" style="fill:#77e4cb">Next.js · Gemini API</text><path d="M441 23h14v14m0-14-16 16" fill="none" stroke="#77e4cb" stroke-width="2" stroke-linecap="round"/>
+</svg>
