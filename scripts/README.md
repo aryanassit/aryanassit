@@ -56,3 +56,23 @@ cookies, browsers or external image requests. The native GitHub contribution
 calendar provides individual-day drill-down. The scheduled workflow now runs
 every six hours (subject to GitHub scheduling) and still publishes only
 changed data. All generated views share the existing public snapshot.
+
+
+## Animated local-weather banner
+
+`render_weather.py` fetches Open-Meteo current conditions for approximate public
+coordinates of Gurugram (city center, not a home or precise location). The
+weather code, day/night, cloud amount, and temperature determine a 48-frame
+looping animated GIF. Night skies, drifting clouds, fog, rain, and snow have
+distinct visual treatments. The observation time is displayed in IST.
+A static PNG is available for reduced-motion preferences. The banner depicts a
+stylized city skyline, not a photograph or live camera feed.
+
+The dedicated workflow runs hourly and only publishes materially changed
+weather or a refreshed verified observation after six hours. On network
+failure, it retains the last verified timestamp and graphics; it never
+invents weather. The profile uses a GIF rather than relying on JavaScript or
+SVG animation support in GitHub's rendering environment. The weather model
+and current weather fields are documented at https://open-meteo.com/en/docs.
+
+Local: `python3 -m pip install Pillow`, then `python3 scripts/render_weather.py`.

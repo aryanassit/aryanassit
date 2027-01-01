@@ -1,0 +1,43 @@
+name: Update animated local weather
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '38 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/render_weather.py'
+      - 'scripts/test_weather.py'
+      - '.github/workflows/refresh-weather.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity-refresh
+  cancel-in-progress: false
+
+jobs:
+  weather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install renderer if needed
+        run: python3 -c 'from PIL import Image' || python3 -m pip install 'Pillow>=10.1,<14'
+      - name: Test weather normalization and animation
+        run: python3 -m unittest discover -s scripts -p 'test_weather.py'
+      - name: Refresh verified city weather
+        run: python3 scripts/render_weather.py
+      - name: Publish changed weather
+        run: |
+          git add assets/profile/weather-banner.gif assets/profile/weather-banner.png assets/profile/weather-data.json
+          if git diff --cached --quiet; then
+            echo "No weather change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(profile): update local weather scene"
+          git push origin HEAD:main

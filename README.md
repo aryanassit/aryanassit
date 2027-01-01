@@ -1,10 +1,11 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/header-light.svg">
-  <img src="assets/profile/header-dark.svg" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/weather-banner.png">
+  <img src="assets/profile/weather-banner.gif" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA. Animated sky reflecting the latest verified Gurugram weather snapshot." width="100%">
 </picture>
+
+<sub>Gurugram weather · <a href="https://open-meteo.com/">Open-Meteo</a> · <a href="https://github.com/aryanassit/aryanassit/actions/workflows/refresh-weather.yml">Weather refresh</a></sub>
 
   <p>
     <a href="https://github.com/aryanassit/Portfolio"><strong>Portfolio</strong></a> ·

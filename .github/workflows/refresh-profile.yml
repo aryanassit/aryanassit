@@ -31,7 +31,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Test generator
-        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+        run: |
+          for test in test_activity.py test_contributions.py test_profile.py test_dimension.py; do
+            python3 -m unittest discover -s scripts -p "$test" || exit 1
+          done
       - name: Refresh public contribution calendar
         env:
           GITHUB_TOKEN: ${{ github.token }}
