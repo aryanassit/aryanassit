@@ -5,7 +5,7 @@
   <img src="assets/profile/weather-banner.gif" alt="Aryan Sharma | Full-stack developer · Applied AI · Java DSA. Animated sky reflecting the latest verified ." width="100%">
 </picture>
 
-<sub>Gurugram weather · <a href="https://open-meteo.com/">Open-Meteo</a> · <a href="https://github.com/aryanassit/aryanassit/actions/workflows/refresh-weather.yml">Weather refresh</a></sub>
+
 
   <p>
     <a href="https://github.com/aryanassit/Portfolio"><strong>Portfolio</strong></a> ·
